@@ -2,6 +2,7 @@
 S.P.A is a virtual electronic store that has been developed by Lior Shor, Idan Pollak and Haim Adrian, as a final project of Software Engineering course at HIT. Year 2020
 The project is written in Java and Swing for UI components.
 
+# Download
 You can download the application from here: **[SPA-1.0.jar](https://github.com/haimadrian/SE-Java-Project/blob/master/Code/build/libs/SPA-1.0-all.jar)**. (_Right click and then "Save link as..."_)<br/>
 This is a runnable jar. You need to install Java in order to run it.<br/>
 Currently the data is stored to disk so you can download and extract the zip file below in order to see some data for presentation / work with the application without having to add all products. (Extract it to C:\temp)<br/>
