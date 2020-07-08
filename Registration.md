@@ -2,7 +2,7 @@ For users that want only to lookup for products, they can enter as guests.
 A guest can add items to cart, but guests will have to register before placing an order.
 
 # Registration
-First, you need to click to Login button
+First, you need to click the Login button
 ![Login Button](https://github.com/haimadrian/SE-Java-Project/blob/master/Wiki/Register/LoginButton.png)
 
 Second, click the Register button
