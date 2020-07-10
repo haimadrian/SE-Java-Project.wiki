@@ -3,7 +3,8 @@ S.P.A is a virtual electronic store that has been developed by Lior Shor, Idan P
 The project is written in Java and Swing framework for UI components.
 
 # Video
-<iframe width="560" height="315" src="https://www.youtube.com/embed/MyhIwLgkjFY" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+Click on the image below in order to view it on YouTube<br/>
+[![S.P.A Demo](https://img.youtube.com/vi/MyhIwLgkjFY/0.jpg)](https://www.youtube.com/watch?v=MyhIwLgkjFY "S.P.A Demo")
 
 # Download
 You can download the application from here: **[SPA-1.0.jar](https://github.com/haimadrian/SE-Java-Project/blob/master/Code/build/libs/SPA-1.0-all.jar)**. (_Right click and then "Save link as..."_)<br/>
